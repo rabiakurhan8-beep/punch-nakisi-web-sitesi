@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="punch, nakış, atölye, sanat, el işi">
+    <meta name="description" content="Punch nakışı atölyemizin iletişim sayfası.">
+    <title>Punch Nakışı | İletişim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Punch Nakışı Atölyem</h1>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="malzemeler.html">Malzemeler</a></li>
+                <li><a href="projelerim.html">Projelerim</a></li>
+                <li><a href="cilginlik.html">Örgü Çılgınlığı</a></li>
+                <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Benimle İletişime Geçin</h2>
+            <p>Punch nakışı malzemeleri, desen önerileri veya "Bu ip neden sürekli sökülüyor?" gibi sorularınız için aşağıdaki formu doldurarak bana ulaşabilirsiniz.</p>
+
+            <div class="mizah-notu">
+                <strong>Not:</strong> Kod hataları (bug) kadar sökülen punch ilmekleri konusunda da dertleşmeye açığım!
+            </div>
+
+            <form action="#" method="post">
+                <label for="adsoyad">Adınız ve Soyadınız:</label>
+                <input type="text" id="adsoyad" name="adsoyad" placeholder="Örn: Rabia ..." required>
+
+                <label for="eposta">E-posta Adresiniz:</label>
+                <input type="email" id="eposta" name="eposta" placeholder="ornek@email.com" required>
+
+                <label for="konu">Mesaj Konusu:</label>
+                <select id="konu" name="konu">
+                    <option value="malzeme">Malzeme ve Kasnak Tavsiyesi</option>
+                    <option value="proje">Yeni Desen / Proje Önerisi</option>
+                    <option value="kurs">İSMEK Kurs Deneyimi Hakkında Soru</option>
+                    <option value="diger">Diğer</option>
+                </select>
+
+                <label for="mesaj">Mesajınız:</label>
+                <textarea id="mesaj" name="mesaj" rows="5" placeholder="Mesajınızı buraya yazabilirsiniz..." required></textarea>
+
+                <button type="submit">Mesajı Gönder</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Punch Nakışı Atölyem | Web Teknolojileri Dönem Ödevi</p>
+    </footer>
+
+</body>
+</html>
